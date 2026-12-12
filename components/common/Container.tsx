@@ -1,8 +1,11 @@
+import type { ReactNode } from "react";
 
-export default function Container({ children, className }: { children: React.ReactNode; className?: string }) {
-  return (
-    <div className={`mx-auto max-w-[clamp(20rem,90vw,1366px)] ${className ?? ""}`}>
-      {children}
-    </div>
-  );
+export function Container({
+  children,
+  className = "",
+}: {
+  children: ReactNode;
+  className?: string;
+}) {
+  return <div className={`container-width ${className}`}>{children}</div>;
 }
