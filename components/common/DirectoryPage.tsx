@@ -1,4 +1,4 @@
-import { ui } from "@/data/template.json";
+import { ui } from "@/data/template-app.json";
 import Link from "next/link";
 import { CollectionGrid } from "./CollectionGrid";
 import { Container } from "./Container";

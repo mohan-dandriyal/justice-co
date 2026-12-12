@@ -1,0 +1,1877 @@
+{
+  "common": {
+    "name": "Justice & Co.",
+    "tagline": "Attorneys at Law",
+    "description": "Justice & Co. is a law practice advising individuals, families and businesses on corporate, disputes, family, property and technology matters with care, discretion and clarity.",
+    "links": [
+      {
+        "label": "Home",
+        "href": "/"
+      },
+      {
+        "label": "About Us",
+        "href": "/about"
+      },
+      {
+        "label": "Practice Areas",
+        "href": "/practice-areas"
+      },
+      {
+        "label": "Our Attorneys",
+        "href": "/attorneys"
+      },
+      {
+        "label": "Case Studies",
+        "href": "/case-studies"
+      },
+      {
+        "label": "Contact",
+        "href": "/contact"
+      }
+    ],
+    "resources": [
+      {
+        "label": "Legal Blog",
+        "href": "/blog"
+      },
+      {
+        "label": "FAQ",
+        "href": "/faq"
+        },
+        {
+          "label": "Testimonials",
+          "href": "/testimonials"
+      }
+    ],
+    "legal": [
+      {
+        "label": "Privacy Policy",
+        "href": "/privacy-policy"
+      },
+      {
+        "label": "Terms & Conditions",
+        "href": "/terms-and-conditions"
+      }
+    ],
+    "consultation": {
+      "label": "Request Consultation",
+      "href": "/consultation"
+    },
+    "why": {
+      "label": "Why Choose Us",
+      "href": "/why-choose-us"
+    },
+    "draft": "Demonstration website. Firm details, attorney profiles and legal content are placeholders and must be reviewed for compliance with the Bar Council of India Rules before publication.",
+    "copyright": "Justice & Co. All rights reserved.",
+    "social": [],
+    "notFound": {
+      "title": "Page not found",
+      "description": "The page you requested may have moved.",
+      "action": {
+        "label": "Return to home",
+        "href": "/"
+      }
+    },
+    "logo": {
+      "src": "/logos/logo-light.webp",
+      "dark": "/logos/logo-dark.webp",
+      "alt": "Justice & Co. Attorneys at Law"
+    },
+    "poweredBy": {
+      "prefix": "Powered by",
+      "label": "Lestow",
+      "href": "https://www.lestow.com/"
+    },
+    "contactMenu": [
+      {
+        "label": "Contact Us",
+        "href": "/contact"
+      },
+      {
+        "label": "Testimonials",
+        "href": "/testimonials"
+      }
+    ]
+  },
+  "home": {
+    "title": "Legal Excellence. Trusted Representation.",
+    "description": "Professional legal guidance to help you navigate complex challenges and protect your rights.",
+    "image": {
+      "src": "/images/hero-lady-justice.webp",
+      "alt": "Bronze statue of Lady Justice holding balanced scales"
+    },
+    "eyebrow": "Integrity. Experience. Justice.",
+    "hero": [
+      {
+        "eyebrow": "Integrity. Experience. Justice.",
+        "title": "Legal Excellence. Trusted Representation.",
+        "description": "Professional legal guidance to help you navigate complex challenges and protect your rights.",
+        "image": {
+          "src": "/images/hero-lady-justice.webp",
+          "alt": "Bronze statue of Lady Justice holding balanced scales"
+        }
+      },
+      {
+        "eyebrow": "Corporate & Commercial Counsel",
+        "title": "Clarity for Decisions That Matter.",
+        "description": "Considered advice on agreements, governance and transactions for growing businesses.",
+        "image": {
+          "src": "/images/hero-courthouse.webp",
+          "alt": "Neoclassical columns of a historic courthouse beneath a dramatic sky"
+        }
+      },
+      {
+        "eyebrow": "Disputes & Litigation",
+        "title": "Prepared Advocacy, Measured Strategy.",
+        "description": "Careful preparation of facts, records and arguments before every step of a dispute.",
+        "image": {
+          "src": "/images/hero-library.webp",
+          "alt": "Classical law library with marble busts and leather-bound volumes"
+        }
+      },
+      {
+        "eyebrow": "Individuals & Families",
+        "title": "Discreet Guidance in Personal Matters.",
+        "description": "Private, respectful counsel on family, property and personal legal questions.",
+        "image": {
+          "src": "/images/hero-gavel.webp",
+          "alt": "Close view of a polished wooden gavel in warm light"
+        }
+      }
+    ],
+    "heroActions": [
+      {
+        "label": "Explore Practice Areas",
+        "href": "/practice-areas"
+      },
+      {
+        "label": "Request Consultation",
+        "href": "/consultation"
+      }
+    ],
+    "about": {
+      "eyebrow": "About the Firm",
+      "title": "Steady counsel through life’s most consequential moments.",
+      "paragraphs": [
+        "Justice & Co. advises individuals, families and businesses facing decisions with legal consequences. Every engagement begins with listening — understanding the facts, the documents and the outcome you are working towards.",
+        "Our attorneys explain options in plain language, prepare thoroughly and keep you informed at every stage, so that you can make decisions with confidence and clarity."
+      ],
+      "image": {
+        "src": "/images/office-interior.webp",
+        "alt": "Quiet, light-filled conference room in a modern law office"
+      },
+      "secondImage": {
+        "src": "/images/scales.webp",
+        "alt": "Antique brass scales of justice resting on a wooden desk"
+      },
+      "badge": {
+        "title": "Integrity · Diligence · Discretion",
+        "text": "The principles behind every matter we accept."
+      },
+      "values": [
+        {
+          "icon": "scale",
+          "title": "Professional Integrity",
+          "description": "Honest assessments and ethical conduct in every matter."
+        },
+        {
+          "icon": "messages",
+          "title": "Clear Communication",
+          "description": "Plain-language advice and timely updates."
+        },
+        {
+          "icon": "lock",
+          "title": "Strict Confidentiality",
+          "description": "Sensitive information handled with care."
+        },
+        {
+          "icon": "compass",
+          "title": "Considered Strategy",
+          "description": "Options weighed against your priorities."
+        }
+      ],
+      "action": {
+        "label": "Learn More About Us",
+        "href": "/about"
+      },
+      "secondaryAction": {
+        "label": "Request Consultation",
+        "href": "/consultation"
+      }
+    },
+    "process": {
+      "eyebrow": "How We Work",
+      "title": "A clear, four-step legal process.",
+      "description": "Every matter follows a structured path, so you always know what happens next.",
+      "items": [
+        {
+          "title": "Initial Consultation",
+          "description": "We listen to your circumstances, note key dates and understand your objectives."
+        },
+        {
+          "title": "Case Evaluation",
+          "description": "We review documents, records and the legal considerations that apply to your matter."
+        },
+        {
+          "title": "Legal Strategy",
+          "description": "We explain realistic options, agree the scope of work and outline the next steps."
+        },
+        {
+          "title": "Representation & Follow-up",
+          "description": "We act on the agreed plan and keep you informed with regular, clear updates."
+        }
+      ]
+    },
+    "faq": {
+      "eyebrow": "Frequently Asked",
+      "title": "Answers before your first meeting.",
+      "description": "Common questions about enquiries, consultations and what to prepare. For anything specific to your matter, please request a discussion.",
+      "image": {
+        "src": "/images/law-books.webp",
+        "alt": "Leather-bound law books beside an open notebook and pen"
+      },
+      "action": {
+        "label": "View All FAQs",
+        "href": "/faq"
+      }
+    },
+    "consultation": {
+      "eyebrow": "Legal Consultation",
+      "title": "Talk through your next step with clarity.",
+      "description": "Share a brief outline of your matter and request an initial discussion. A request does not confirm an appointment or create an attorney–client relationship.",
+      "image": {
+        "src": "/images/library-dark.webp",
+        "alt": "Warmly lit shelves of antique law books in a private library"
+      },
+      "action": {
+        "label": "Request Consultation",
+        "href": "/consultation"
+      },
+      "secondaryAction": {
+        "label": "Contact the Office",
+        "href": "/contact"
+      }
+    },
+    "practice": {
+      "eyebrow": "Our Expertise",
+      "title": "Focused counsel across ten areas of law.",
+      "description": "From boardroom agreements to deeply personal family matters, each practice is guided by careful preparation and clear, honest advice.",
+      "action": {
+        "label": "View All Practice Areas",
+        "href": "/practice-areas"
+      }
+    },
+    "attorneysSection": {
+      "eyebrow": "Our Attorneys",
+      "title": "Counsel you can speak with candidly.",
+      "description": "Meet the attorneys who will listen, prepare and guide you through each stage of your matter.",
+      "action": {
+        "label": "Meet the Team",
+        "href": "/attorneys"
+      }
+    },
+    "casesSection": {
+      "eyebrow": "Case Studies",
+      "title": "How matters are approached.",
+      "description": "Anonymised, illustrative scenarios showing how legal questions are assessed. No real client or outcome is represented.",
+      "action": {
+        "label": "View All Case Studies",
+        "href": "/case-studies"
+      }
+    },
+    "insightsSection": {
+      "eyebrow": "Legal Insights",
+      "title": "Plain-language legal reading.",
+      "description": "General information articles to help you prepare. They are not legal advice for your specific circumstances.",
+      "action": {
+        "label": "Visit the Legal Blog",
+        "href": "/blog"
+      }
+    }
+  },
+  "about": {
+    "title": "About Justice & Co.",
+    "description": "A closer look at how Justice & Co. approaches legal questions, client relationships, and the work that follows a first conversation.",
+    "image": {
+      "src": "/images/hero-library.webp",
+      "alt": "Classical law library with marble busts"
+    },
+    "sections": [
+      {
+        "heading": "Understand the circumstances",
+        "text": "We look at the sequence of events, the relevant records, and what the client wants to achieve. Those details guide the questions we ask and the work we discuss."
+      },
+      {
+        "heading": "Explain the choices",
+        "text": "We discuss practical options, the information still needed, and the potential implications of each next step in plain language."
+      },
+      {
+        "heading": "Handle information with care",
+        "text": "We agree how to share documents and protect sensitive information, and consider conflicts and professional obligations before accepting work."
+      }
+    ],
+    "storyImage": {
+      "src": "/images/office-interior.webp",
+      "alt": "Conference room in a modern law office"
+    },
+    "approachEyebrow": "How we work",
+    "approachTitle": "Principles behind the practice",
+    "introduction": {
+      "eyebrow": "The firm",
+      "title": "Careful preparation. Clear advice.",
+      "paragraphs": [
+        "Justice & Co. is presented as a practice for individuals, families, and businesses facing decisions with legal consequences. Our approach starts with the facts, the people involved, and what needs to happen next.",
+        "An initial discussion helps identify the key documents, any immediate deadlines, and the questions that need closer attention. Where an engagement proceeds, its scope, responsibilities, and communication arrangements are agreed together."
+      ]
+    }
+  },
+  "practiceAreas": {
+    "title": "Practice Areas",
+    "description": "Ten focused practice areas serving individuals, families and businesses with careful preparation and clear advice.",
+    "image": {
+      "src": "/images/hero-courthouse.webp",
+      "alt": "Neoclassical columns of a historic courthouse"
+    },
+    "eyebrow": "Our Expertise",
+    "action": "Explore More",
+    "items": [
+      {
+        "slug": "corporate-law",
+        "category": "Business",
+        "title": "Corporate & Business Law",
+        "description": "Company formation, governance, commercial contracts and transactions for founders, boards and businesses.",
+        "image": {
+          "src": "/images/practice-corporate.webp",
+          "alt": "Two professionals reviewing and signing a commercial agreement"
+        },
+        "icon": "briefcase"
+      },
+      {
+        "slug": "criminal-law",
+        "category": "Disputes",
+        "title": "Criminal Defense",
+        "description": "Representation and guidance through investigations, bail, trial and appeal proceedings.",
+        "image": {
+          "src": "/images/practice-criminal.webp",
+          "alt": "Wooden judge’s gavel on a light surface"
+        },
+        "icon": "gavel"
+      },
+      {
+        "slug": "family-law",
+        "category": "Individuals",
+        "title": "Family & Divorce Law",
+        "description": "Sensitive counsel on divorce, separation, child custody, maintenance and family settlements.",
+        "image": {
+          "src": "/images/practice-family.webp",
+          "alt": "Two people holding hands in reassurance"
+        },
+        "icon": "users"
+      },
+      {
+        "slug": "property-law",
+        "category": "Business",
+        "title": "Real Estate & Property Law",
+        "description": "Title due diligence, sale and lease documentation, tenancy and property disputes.",
+        "image": {
+          "src": "/images/practice-property.webp",
+          "alt": "Model house with a set of keys on a wooden table"
+        },
+        "icon": "building"
+      },
+      {
+        "slug": "civil-litigation",
+        "category": "Disputes",
+        "title": "Civil Litigation",
+        "description": "Assessment, negotiation and representation in contractual, recovery and civil disputes.",
+        "image": {
+          "src": "/images/practice-civil.webp",
+          "alt": "Facade of a columned courthouse building"
+        },
+        "icon": "landmark"
+      },
+      {
+        "slug": "employment-law",
+        "category": "Business",
+        "title": "Employment & Labour Law",
+        "description": "Employment contracts, workplace policies, compliance and employee disputes.",
+        "image": {
+          "src": "/images/practice-employment.webp",
+          "alt": "Colleagues working together around a large table"
+        },
+        "icon": "badge"
+      },
+      {
+        "slug": "intellectual-property",
+        "category": "Business",
+        "title": "Intellectual Property Law",
+        "description": "Trademarks, copyright, licensing and protection of creative and commercial assets.",
+        "image": {
+          "src": "/images/practice-ip.webp",
+          "alt": "Two professionals discussing ideas at a whiteboard"
+        },
+        "icon": "lightbulb"
+      },
+      {
+        "slug": "tax-law",
+        "category": "Business",
+        "title": "Taxation Law",
+        "description": "Review of tax notices, assessments, documentation and representation in tax disputes.",
+        "image": {
+          "src": "/images/practice-tax.webp",
+          "alt": "Tax documents and a calculator on a desk"
+        },
+        "icon": "receipt"
+      },
+      {
+        "slug": "immigration-law",
+        "category": "Individuals",
+        "title": "Immigration Law",
+        "description": "Visa, residency and documentation planning for individuals, families and employers.",
+        "image": {
+          "src": "/images/practice-immigration.webp",
+          "alt": "Aircraft wing above the clouds at sunset"
+        },
+        "icon": "plane"
+      },
+      {
+        "slug": "cyber-law",
+        "category": "Business",
+        "title": "Cyber & Technology Law",
+        "description": "Data protection, privacy compliance, technology contracts and cyber incident response.",
+        "image": {
+          "src": "/images/practice-cyber.webp",
+          "alt": "Illuminated circuit board in teal light"
+        },
+        "icon": "shield"
+      }
+    ]
+  },
+  "practiceAreaDetails": [
+    {
+      "slug": "corporate-law",
+      "sections": [
+        {
+          "heading": "Overview",
+          "text": "Corporate and commercial decisions shape the future of a business. We advise founders, directors and companies on structuring, governance and the agreements that support day-to-day operations and growth."
+        },
+        {
+          "heading": "Our approach",
+          "text": "We start by understanding the commercial objective, then review constitutional documents, existing contracts and approvals so that advice is practical, proportionate and aligned with applicable company and contract law."
+        }
+      ],
+      "services": [
+        "Company incorporation and structuring",
+        "Shareholder and joint venture agreements",
+        "Board governance and statutory compliance",
+        "Commercial contract drafting and review",
+        "Mergers, acquisitions and due diligence",
+        "Restructuring and exit planning"
+      ],
+      "assistance": [
+        "Reviewing constitutional and corporate records",
+        "Identifying contractual risks and obligations",
+        "Preparing negotiation positions",
+        "Coordinating filings and approvals"
+      ],
+      "faqs": [
+        {
+          "category": "Business",
+          "question": "What should I bring to a corporate law consultation?",
+          "answer": "Bring your incorporation documents, current shareholding details, key contracts and a short note on the decision or transaction you are considering."
+        },
+        {
+          "category": "Business",
+          "question": "Can you review a contract before I sign it?",
+          "answer": "Yes. A review typically covers obligations, liability, termination rights and any terms that may need negotiation before signing."
+        }
+      ]
+    },
+    {
+      "slug": "criminal-law",
+      "sections": [
+        {
+          "heading": "Overview",
+          "text": "Being involved in a criminal investigation or proceeding is stressful and time-sensitive. We provide measured guidance on rights, procedure and the steps involved at each stage of the process."
+        },
+        {
+          "heading": "Our approach",
+          "text": "We focus on understanding the facts, the documents on record and the procedural position, then explain options clearly so that informed decisions can be made promptly."
+        }
+      ],
+      "services": [
+        "Advice during investigation and inquiry",
+        "Anticipatory and regular bail applications",
+        "Trial preparation and representation",
+        "Review of charge sheets and evidence",
+        "Appeals and revision proceedings",
+        "White-collar and economic offence matters"
+      ],
+      "assistance": [
+        "Explaining rights and procedural stages",
+        "Reviewing FIRs, notices and records",
+        "Preparing applications and responses",
+        "Coordinating timelines and court dates"
+      ],
+      "faqs": [
+        {
+          "category": "Disputes",
+          "question": "What should I do if I receive a police notice?",
+          "answer": "Keep the notice safe, note any dates mentioned and seek legal advice promptly before responding or appearing."
+        },
+        {
+          "category": "Disputes",
+          "question": "Is my conversation with an attorney confidential?",
+          "answer": "Communications made for the purpose of seeking legal advice are generally protected. We will explain how confidentiality applies at your first discussion."
+        }
+      ]
+    },
+    {
+      "slug": "family-law",
+      "sections": [
+        {
+          "heading": "Overview",
+          "text": "Family matters are deeply personal. We offer discreet, respectful counsel on separation, divorce, custody and related arrangements, with a focus on clarity and the wellbeing of everyone involved."
+        },
+        {
+          "heading": "Our approach",
+          "text": "We listen carefully, explain the legal framework in plain language and, where appropriate, explore mediation and settlement before contested proceedings."
+        }
+      ],
+      "services": [
+        "Mutual consent and contested divorce",
+        "Child custody and visitation arrangements",
+        "Maintenance and alimony",
+        "Domestic violence protection matters",
+        "Family settlement agreements",
+        "Guardianship and adoption"
+      ],
+      "assistance": [
+        "Understanding your options and rights",
+        "Preparing financial and personal records",
+        "Exploring mediation and settlement",
+        "Representation in family court"
+      ],
+      "faqs": [
+        {
+          "category": "Individuals",
+          "question": "How long does a mutual consent divorce take?",
+          "answer": "Timelines vary with the court and circumstances. We will explain the statutory steps and likely timeframe at your consultation."
+        },
+        {
+          "category": "Individuals",
+          "question": "Can custody arrangements be changed later?",
+          "answer": "Arrangements can be revisited when circumstances change. The welfare of the child remains the central consideration."
+        }
+      ]
+    },
+    {
+      "slug": "property-law",
+      "sections": [
+        {
+          "heading": "Overview",
+          "text": "Property is often a significant investment. We assist buyers, sellers, landlords, tenants and developers with documentation, due diligence and disputes concerning land and buildings."
+        },
+        {
+          "heading": "Our approach",
+          "text": "We review title history, approvals and agreements carefully, identifying risks early so that transactions and disputes can be handled with confidence."
+        }
+      ],
+      "services": [
+        "Title search and due diligence",
+        "Sale deeds and agreements to sell",
+        "Lease and leave-and-licence agreements",
+        "Registration and documentation support",
+        "Landlord–tenant disputes",
+        "Partition and possession matters"
+      ],
+      "assistance": [
+        "Reviewing title and approval documents",
+        "Drafting and negotiating agreements",
+        "Identifying encumbrances and risks",
+        "Representation in property disputes"
+      ],
+      "faqs": [
+        {
+          "category": "Business",
+          "question": "What documents are needed for title verification?",
+          "answer": "Typically the chain of title deeds, tax receipts, encumbrance records and relevant approvals. We will provide a checklist for your property."
+        },
+        {
+          "category": "Business",
+          "question": "Should a lease agreement be registered?",
+          "answer": "Registration requirements depend on the term and local law. We will advise on the appropriate format and formalities."
+        }
+      ]
+    },
+    {
+      "slug": "civil-litigation",
+      "sections": [
+        {
+          "heading": "Overview",
+          "text": "Civil disputes require careful preparation and a clear view of the options. We advise on contractual, recovery, injunction and other civil matters, from early assessment through to court proceedings."
+        },
+        {
+          "heading": "Our approach",
+          "text": "We build a precise chronology linked to supporting records, assess strengths and risks candidly, and consider negotiation or alternative dispute resolution where it serves your interests."
+        }
+      ],
+      "services": [
+        "Dispute assessment and legal notices",
+        "Recovery and commercial suits",
+        "Injunctions and interim relief",
+        "Pleadings, evidence and arguments",
+        "Arbitration and mediation",
+        "Execution of decrees"
+      ],
+      "assistance": [
+        "Organising evidence and chronology",
+        "Assessing limitation and jurisdiction",
+        "Preparing for settlement discussions",
+        "Representation before courts and tribunals"
+      ],
+      "faqs": [
+        {
+          "category": "Disputes",
+          "question": "Is there a time limit to file a civil claim?",
+          "answer": "Most claims are subject to limitation periods. Seek advice early so that the applicable period can be assessed for your matter."
+        },
+        {
+          "category": "Disputes",
+          "question": "Can a dispute be settled without going to court?",
+          "answer": "Many disputes are resolved through negotiation, mediation or arbitration. We will discuss whether these options suit your circumstances."
+        }
+      ]
+    },
+    {
+      "slug": "employment-law",
+      "sections": [
+        {
+          "heading": "Overview",
+          "text": "Clear employment practices protect both employers and employees. We advise on contracts, policies, compliance and the resolution of workplace disputes."
+        },
+        {
+          "heading": "Our approach",
+          "text": "We review agreements and policies against applicable labour and employment laws, and help resolve issues fairly and in a well-documented manner."
+        }
+      ],
+      "services": [
+        "Employment contracts and offer letters",
+        "HR policies and employee handbooks",
+        "Labour law compliance reviews",
+        "Workplace investigations and POSH matters",
+        "Termination and separation agreements",
+        "Employment disputes and claims"
+      ],
+      "assistance": [
+        "Reviewing contracts and policies",
+        "Advising on compliance obligations",
+        "Supporting internal investigations",
+        "Representation in employment disputes"
+      ],
+      "faqs": [
+        {
+          "category": "Business",
+          "question": "Do you advise both employers and employees?",
+          "answer": "Yes, subject to conflict checks. We advise employers on compliance and policies and employees on their contractual and statutory rights."
+        },
+        {
+          "category": "Business",
+          "question": "What should I bring for a termination matter?",
+          "answer": "Bring your appointment letter, contract, relevant correspondence, pay records and any notice you have received or issued."
+        }
+      ]
+    },
+    {
+      "slug": "intellectual-property",
+      "sections": [
+        {
+          "heading": "Overview",
+          "text": "Ideas, brands and creative works are valuable assets. We help businesses and creators protect, license and enforce their intellectual property."
+        },
+        {
+          "heading": "Our approach",
+          "text": "We identify the assets that matter most, advise on registration and ownership, and structure agreements that protect your rights when working with others."
+        }
+      ],
+      "services": [
+        "Trademark search, filing and prosecution",
+        "Copyright protection and registration",
+        "Licensing and assignment agreements",
+        "Brand protection strategy",
+        "Infringement notices and disputes",
+        "IP due diligence for transactions"
+      ],
+      "assistance": [
+        "Identifying and documenting IP assets",
+        "Advising on registration strategy",
+        "Drafting licensing agreements",
+        "Responding to infringement concerns"
+      ],
+      "faqs": [
+        {
+          "category": "Business",
+          "question": "Should I register my trademark?",
+          "answer": "Registration provides clearer rights and stronger remedies. We can conduct a search and advise on the classes relevant to your business."
+        },
+        {
+          "category": "Business",
+          "question": "Who owns work created by a freelancer?",
+          "answer": "Ownership depends on the agreement in place. A written assignment clause is usually needed to transfer rights to the commissioning party."
+        }
+      ]
+    },
+    {
+      "slug": "tax-law",
+      "sections": [
+        {
+          "heading": "Overview",
+          "text": "Tax notices and assessments can be complex and time-bound. We assist individuals and businesses in understanding tax positions and responding to proceedings."
+        },
+        {
+          "heading": "Our approach",
+          "text": "We review notices, records and filings carefully, coordinate with your accountants where needed, and prepare well-reasoned responses within applicable timelines."
+        }
+      ],
+      "services": [
+        "Review of direct and indirect tax notices",
+        "Assessment and reassessment proceedings",
+        "GST advisory and disputes",
+        "Appeals before tax authorities and tribunals",
+        "Tax documentation and compliance review",
+        "Advice on transaction tax implications"
+      ],
+      "assistance": [
+        "Analysing notices and deadlines",
+        "Organising supporting records",
+        "Drafting replies and submissions",
+        "Representation in appellate proceedings"
+      ],
+      "faqs": [
+        {
+          "category": "Business",
+          "question": "I received a tax notice. What should I do first?",
+          "answer": "Note the response deadline, gather the related returns and records, and seek advice before replying."
+        },
+        {
+          "category": "Business",
+          "question": "Do you work with chartered accountants?",
+          "answer": "Yes. We frequently coordinate with accountants to align the legal and financial aspects of a response."
+        }
+      ]
+    },
+    {
+      "slug": "immigration-law",
+      "sections": [
+        {
+          "heading": "Overview",
+          "text": "Moving across borders involves detailed requirements. We assist individuals, families and employers with visa, residency and documentation planning."
+        },
+        {
+          "heading": "Our approach",
+          "text": "We review eligibility and documents carefully, explain the process clearly and help prepare complete, accurate applications and responses."
+        }
+      ],
+      "services": [
+        "Visa eligibility assessment",
+        "Work, business and family visa documentation",
+        "Overseas Citizenship of India (OCI) matters",
+        "Employer immigration compliance",
+        "Responses to queries and refusals",
+        "Document legalisation support"
+      ],
+      "assistance": [
+        "Assessing eligibility and options",
+        "Preparing document checklists",
+        "Reviewing applications before submission",
+        "Responding to authority queries"
+      ],
+      "faqs": [
+        {
+          "category": "Individuals",
+          "question": "Can you guarantee a visa approval?",
+          "answer": "No. Decisions rest with the relevant authorities. We help prepare accurate, complete applications and explain the requirements."
+        },
+        {
+          "category": "Individuals",
+          "question": "How early should I begin the process?",
+          "answer": "As early as possible. Some documents take time to obtain, and processing periods vary by category and country."
+        }
+      ]
+    },
+    {
+      "slug": "cyber-law",
+      "sections": [
+        {
+          "heading": "Overview",
+          "text": "Technology brings new legal questions. We advise on data protection, privacy, technology contracts and the legal response to cyber incidents."
+        },
+        {
+          "heading": "Our approach",
+          "text": "We translate technical facts into legal considerations, review your data practices against applicable laws, and help you respond calmly and promptly when incidents occur."
+        }
+      ],
+      "services": [
+        "Data protection and privacy compliance",
+        "Privacy policies and terms of use",
+        "Technology, SaaS and licensing contracts",
+        "Cyber incident response guidance",
+        "Online defamation and content matters",
+        "IT Act and digital evidence advisory"
+      ],
+      "assistance": [
+        "Mapping data flows and obligations",
+        "Drafting policies and agreements",
+        "Coordinating incident response steps",
+        "Advising on reporting requirements"
+      ],
+      "faqs": [
+        {
+          "category": "Business",
+          "question": "Does my business need a privacy policy?",
+          "answer": "If you collect personal data, a clear privacy notice is generally required. We will advise on content suited to your operations."
+        },
+        {
+          "category": "Business",
+          "question": "What should we do after a data breach?",
+          "answer": "Contain the incident, preserve records and seek advice promptly regarding notification and reporting obligations."
+        }
+      ]
+    }
+  ],
+  "attorneys": {
+    "title": "Our Attorneys",
+    "description": "Meet the attorneys behind Justice & Co. Profiles shown are demonstration content until verified details are supplied.",
+    "image": {
+      "src": "/images/boardroom.webp",
+      "alt": "Legal team meeting around a conference table"
+    },
+    "eyebrow": "The Team",
+    "action": "View Profile",
+    "items": [
+      {
+        "slug": "ananya-mehra",
+        "category": "Corporate & Business Law",
+        "role": "Partner",
+        "practice": "corporate-law",
+        "title": "Ananya Mehra",
+        "description": "Demonstration profile",
+        "image": {
+          "src": "/images/attorney-2.webp",
+          "alt": "Portrait used for the fictional attorney profile of Ananya Mehra"
+        }
+      },
+      {
+        "slug": "arjun-rao",
+        "category": "Civil Litigation",
+        "role": "Partner",
+        "practice": "civil-litigation",
+        "title": "Arjun Rao",
+        "description": "Demonstration profile",
+        "image": {
+          "src": "/images/attorney-1.webp",
+          "alt": "Portrait used for the fictional attorney profile of Arjun Rao"
+        }
+      },
+      {
+        "slug": "vikram-malhotra",
+        "category": "Criminal Defense",
+        "role": "Senior Associate",
+        "practice": "criminal-law",
+        "title": "Vikram Malhotra",
+        "description": "Demonstration profile",
+        "image": {
+          "src": "/images/attorney-3.webp",
+          "alt": "Portrait used for the fictional attorney profile of Vikram Malhotra"
+        }
+      },
+      {
+        "slug": "meera-iyer",
+        "category": "Family & Divorce Law",
+        "role": "Senior Associate",
+        "practice": "family-law",
+        "title": "Meera Iyer",
+        "description": "Demonstration profile",
+        "image": {
+          "src": "/images/attorney-4.webp",
+          "alt": "Portrait used for the fictional attorney profile of Meera Iyer"
+        }
+      },
+      {
+        "slug": "rohan-kapoor",
+        "category": "Intellectual Property Law",
+        "role": "Associate",
+        "practice": "intellectual-property",
+        "title": "Rohan Kapoor",
+        "description": "Demonstration profile",
+        "image": {
+          "src": "/images/attorney-5.webp",
+          "alt": "Portrait used for the fictional attorney profile of Rohan Kapoor"
+        }
+      },
+      {
+        "slug": "kabir-sen",
+        "category": "Cyber & Technology Law",
+        "role": "Associate",
+        "practice": "cyber-law",
+        "title": "Kabir Sen",
+        "description": "Demonstration profile",
+        "image": {
+          "src": "/images/attorney-6.webp",
+          "alt": "Portrait used for the fictional attorney profile of Kabir Sen"
+        }
+      }
+    ]
+  },
+  "attorneyDetails": [
+    {
+      "slug": "ananya-mehra",
+      "notice": "Demonstration profile. This fictional attorney and stock photograph illustrate the layout; real details must be supplied and verified.",
+      "sections": [
+        {
+          "heading": "Biography",
+          "text": "Ananya Mehra is a fictional partner shown in the Corporate & Business Law practice for demonstration purposes. A verified professional biography will replace this text."
+        },
+        {
+          "heading": "Education",
+          "text": "Verified academic qualifications to be supplied."
+        },
+        {
+          "heading": "Qualifications",
+          "text": "Bar enrolment details and professional credentials to be supplied and verified."
+        },
+        {
+          "heading": "Practice areas",
+          "text": "Corporate & Business Law"
+        },
+        {
+          "heading": "Professional memberships",
+          "text": "Verified memberships to be supplied."
+        },
+        {
+          "heading": "Languages",
+          "text": "English, Hindi"
+        }
+      ]
+    },
+    {
+      "slug": "arjun-rao",
+      "notice": "Demonstration profile. This fictional attorney and stock photograph illustrate the layout; real details must be supplied and verified.",
+      "sections": [
+        {
+          "heading": "Biography",
+          "text": "Arjun Rao is a fictional partner shown in the Civil Litigation practice for demonstration purposes. A verified professional biography will replace this text."
+        },
+        {
+          "heading": "Education",
+          "text": "Verified academic qualifications to be supplied."
+        },
+        {
+          "heading": "Qualifications",
+          "text": "Bar enrolment details and professional credentials to be supplied and verified."
+        },
+        {
+          "heading": "Practice areas",
+          "text": "Civil Litigation"
+        },
+        {
+          "heading": "Professional memberships",
+          "text": "Verified memberships to be supplied."
+        },
+        {
+          "heading": "Languages",
+          "text": "English, Hindi, Telugu"
+        }
+      ]
+    },
+    {
+      "slug": "vikram-malhotra",
+      "notice": "Demonstration profile. This fictional attorney and stock photograph illustrate the layout; real details must be supplied and verified.",
+      "sections": [
+        {
+          "heading": "Biography",
+          "text": "Vikram Malhotra is a fictional senior associate shown in the Criminal Defense practice for demonstration purposes. A verified professional biography will replace this text."
+        },
+        {
+          "heading": "Education",
+          "text": "Verified academic qualifications to be supplied."
+        },
+        {
+          "heading": "Qualifications",
+          "text": "Bar enrolment details and professional credentials to be supplied and verified."
+        },
+        {
+          "heading": "Practice areas",
+          "text": "Criminal Defense"
+        },
+        {
+          "heading": "Professional memberships",
+          "text": "Verified memberships to be supplied."
+        },
+        {
+          "heading": "Languages",
+          "text": "English, Hindi, Punjabi"
+        }
+      ]
+    },
+    {
+      "slug": "meera-iyer",
+      "notice": "Demonstration profile. This fictional attorney and stock photograph illustrate the layout; real details must be supplied and verified.",
+      "sections": [
+        {
+          "heading": "Biography",
+          "text": "Meera Iyer is a fictional senior associate shown in the Family & Divorce Law practice for demonstration purposes. A verified professional biography will replace this text."
+        },
+        {
+          "heading": "Education",
+          "text": "Verified academic qualifications to be supplied."
+        },
+        {
+          "heading": "Qualifications",
+          "text": "Bar enrolment details and professional credentials to be supplied and verified."
+        },
+        {
+          "heading": "Practice areas",
+          "text": "Family & Divorce Law"
+        },
+        {
+          "heading": "Professional memberships",
+          "text": "Verified memberships to be supplied."
+        },
+        {
+          "heading": "Languages",
+          "text": "English, Tamil, Hindi"
+        }
+      ]
+    },
+    {
+      "slug": "rohan-kapoor",
+      "notice": "Demonstration profile. This fictional attorney and stock photograph illustrate the layout; real details must be supplied and verified.",
+      "sections": [
+        {
+          "heading": "Biography",
+          "text": "Rohan Kapoor is a fictional associate shown in the Intellectual Property Law practice for demonstration purposes. A verified professional biography will replace this text."
+        },
+        {
+          "heading": "Education",
+          "text": "Verified academic qualifications to be supplied."
+        },
+        {
+          "heading": "Qualifications",
+          "text": "Bar enrolment details and professional credentials to be supplied and verified."
+        },
+        {
+          "heading": "Practice areas",
+          "text": "Intellectual Property Law"
+        },
+        {
+          "heading": "Professional memberships",
+          "text": "Verified memberships to be supplied."
+        },
+        {
+          "heading": "Languages",
+          "text": "English, Hindi"
+        }
+      ]
+    },
+    {
+      "slug": "kabir-sen",
+      "notice": "Demonstration profile. This fictional attorney and stock photograph illustrate the layout; real details must be supplied and verified.",
+      "sections": [
+        {
+          "heading": "Biography",
+          "text": "Kabir Sen is a fictional associate shown in the Cyber & Technology Law practice for demonstration purposes. A verified professional biography will replace this text."
+        },
+        {
+          "heading": "Education",
+          "text": "Verified academic qualifications to be supplied."
+        },
+        {
+          "heading": "Qualifications",
+          "text": "Bar enrolment details and professional credentials to be supplied and verified."
+        },
+        {
+          "heading": "Practice areas",
+          "text": "Cyber & Technology Law"
+        },
+        {
+          "heading": "Professional memberships",
+          "text": "Verified memberships to be supplied."
+        },
+        {
+          "heading": "Languages",
+          "text": "English, Bengali, Hindi"
+        }
+      ]
+    }
+  ],
+  "whyChooseUs": {
+    "title": "Principles that guide every matter.",
+    "description": "What clients can expect when they work with Justice & Co. — from the first conversation to the final update.",
+    "image": {
+      "src": "/images/handshake.webp",
+      "alt": "Two professionals shaking hands across a desk"
+    },
+    "eyebrow": "Why Choose Us",
+    "features": [
+      {
+        "icon": "scale",
+        "title": "Professional Legal Expertise",
+        "description": "Careful analysis of facts, documents and the law that applies to your matter."
+      },
+      {
+        "icon": "handshake",
+        "title": "Client-Focused Approach",
+        "description": "Advice shaped around your priorities, timelines and circumstances."
+      },
+      {
+        "icon": "messages",
+        "title": "Transparent Communication",
+        "description": "Clear explanations of scope, fees and progress at every stage."
+      },
+      {
+        "icon": "lock",
+        "title": "Confidentiality",
+        "description": "Sensitive information handled discreetly through agreed, secure channels."
+      },
+      {
+        "icon": "compass",
+        "title": "Strategic Legal Guidance",
+        "description": "Realistic options weighed against their practical implications."
+      },
+      {
+        "icon": "badge",
+        "title": "Ethical Representation",
+        "description": "Conflict checks and professional obligations reviewed before work begins."
+      }
+    ],
+    "portrait": {
+      "src": "/images/attorney-1.webp",
+      "alt": "Attorney in a dark suit standing with arms folded"
+    }
+  },
+  "caseStudies": {
+    "title": "Case Studies",
+    "description": "Illustrative scenarios showing how legal matters can be assessed.",
+    "image": {
+      "src": "/images/courthouse-lyon.webp",
+      "alt": "Stone columns of a historic courthouse"
+    },
+    "eyebrow": "Illustrative Matters",
+    "action": "Read Case Study",
+    "items": [
+      {
+        "slug": "commercial-lease-review",
+        "category": "Property",
+        "practice": "property-law",
+        "title": "Assessing a commercial lease",
+        "description": "A fictional tenant weighs repair obligations and early exit terms.",
+        "image": {
+          "src": "/images/city-towers.webp",
+          "alt": "Glass office towers viewed from street level"
+        }
+      },
+      {
+        "slug": "shareholder-agreement",
+        "category": "Corporate",
+        "practice": "corporate-law",
+        "title": "Planning for a shareholder transition",
+        "description": "An illustrative ownership transition at a closely held business.",
+        "image": {
+          "src": "/images/boardroom.webp",
+          "alt": "Business meeting around a boardroom table"
+        }
+      },
+      {
+        "slug": "contract-dispute",
+        "category": "Litigation",
+        "practice": "civil-litigation",
+        "title": "Preparing for a contract dispute",
+        "description": "A fictional supplier organizes records after a delivery dispute.",
+        "image": {
+          "src": "/images/document-signing.webp",
+          "alt": "Hand signing a document with a fountain pen"
+        }
+      },
+      {
+        "slug": "workplace-policy",
+        "category": "Employment",
+        "practice": "employment-law",
+        "title": "Reviewing a workplace policy",
+        "description": "A fictional employer identifies gaps in a workplace policy.",
+        "image": {
+          "src": "/images/office-corridor.webp",
+          "alt": "Corridor of a modern office"
+        }
+      }
+    ]
+  },
+  "caseStudyDetails": [
+    {
+      "slug": "commercial-lease-review",
+      "notice": "Illustrative example. No client or outcome is represented.",
+      "sections": [
+        {
+          "heading": "Case overview",
+          "text": "A fictional tenant weighs repair obligations and early exit terms."
+        },
+        {
+          "heading": "Legal issue",
+          "text": "Identify which terms or obligations are in question and which facts need confirmation."
+        },
+        {
+          "heading": "Legal considerations",
+          "text": "Review the written terms, relevant correspondence and sequence of events."
+        },
+        {
+          "heading": "Approach",
+          "text": "Collect the current documents and identify open questions before assessing options."
+        }
+      ]
+    },
+    {
+      "slug": "shareholder-agreement",
+      "notice": "Illustrative example. No client or outcome is represented.",
+      "sections": [
+        {
+          "heading": "Case overview",
+          "text": "An illustrative ownership transition at a closely held business."
+        },
+        {
+          "heading": "Legal issue",
+          "text": "Identify which terms or obligations are in question and which facts need confirmation."
+        },
+        {
+          "heading": "Legal considerations",
+          "text": "Review the written terms, relevant correspondence and sequence of events."
+        },
+        {
+          "heading": "Approach",
+          "text": "Collect the current documents and identify open questions before assessing options."
+        }
+      ]
+    },
+    {
+      "slug": "contract-dispute",
+      "notice": "Illustrative example. No client or outcome is represented.",
+      "sections": [
+        {
+          "heading": "Case overview",
+          "text": "A fictional supplier organizes records after a delivery dispute."
+        },
+        {
+          "heading": "Legal issue",
+          "text": "Identify which terms or obligations are in question and which facts need confirmation."
+        },
+        {
+          "heading": "Legal considerations",
+          "text": "Review the written terms, relevant correspondence and sequence of events."
+        },
+        {
+          "heading": "Approach",
+          "text": "Collect the current documents and identify open questions before assessing options."
+        }
+      ]
+    },
+    {
+      "slug": "workplace-policy",
+      "notice": "Illustrative example. No client or outcome is represented.",
+      "sections": [
+        {
+          "heading": "Case overview",
+          "text": "A fictional employer identifies gaps in a workplace policy."
+        },
+        {
+          "heading": "Legal issue",
+          "text": "Identify which terms or obligations are in question and which facts need confirmation."
+        },
+        {
+          "heading": "Legal considerations",
+          "text": "Review the written terms, relevant correspondence and sequence of events."
+        },
+        {
+          "heading": "Approach",
+          "text": "Collect the current documents and identify open questions before assessing options."
+        }
+      ]
+    }
+  ],
+  "blog": {
+    "title": "Legal Blog",
+    "description": "Plain-language articles about working with legal documents.",
+    "image": {
+      "src": "/images/library-hall.webp",
+      "alt": "Long library hall lined with books"
+    },
+    "eyebrow": "Legal Insights",
+    "action": "Read Article",
+    "items": [
+      {
+        "slug": "prepare-for-consultation",
+        "category": "Consultations",
+        "author": "Justice & Co. Editorial Draft",
+        "date": "2026-11-24",
+        "readingTime": "2 min read",
+        "title": "Preparing for an initial legal consultation",
+        "description": "Create a timeline and list questions before a first meeting.",
+        "image": {
+          "src": "/images/law-books.webp",
+          "alt": "Law books beside an open notebook"
+        }
+      },
+      {
+        "slug": "commercial-contract-records",
+        "category": "Corporate",
+        "author": "Justice & Co. Editorial Draft",
+        "date": "2026-11-20",
+        "readingTime": "2 min read",
+        "title": "Keeping useful commercial contract records",
+        "description": "Organize drafts, approvals, signed agreements and amendments.",
+        "image": {
+          "src": "/images/document-signing.webp",
+          "alt": "Hand signing a commercial document"
+        }
+      },
+      {
+        "slug": "organize-dispute-documents",
+        "category": "Litigation",
+        "author": "Justice & Co. Editorial Draft",
+        "date": "2026-11-16",
+        "readingTime": "2 min read",
+        "title": "Organizing documents for a dispute",
+        "description": "Build a chronology that links events to supporting records.",
+        "image": {
+          "src": "/images/bookshelf.webp",
+          "alt": "Shelves of legal reference books"
+        }
+      },
+      {
+        "slug": "privacy-questions",
+        "category": "Technology",
+        "author": "Justice & Co. Editorial Draft",
+        "date": "2026-11-12",
+        "readingTime": "2 min read",
+        "title": "Questions to ask about a privacy notice",
+        "description": "Identify what information is collected and who can access it.",
+        "image": {
+          "src": "/images/practice-cyber.webp",
+          "alt": "Illuminated circuit board"
+        }
+      }
+    ]
+  },
+  "blogDetails": [
+    {
+      "slug": "prepare-for-consultation",
+      "notice": "Draft general legal information. Seek advice on your specific circumstances.",
+      "sections": [
+        {
+          "heading": "Start with the essentials",
+          "text": "Create a timeline and list questions before a first meeting."
+        },
+        {
+          "heading": "Organize the record",
+          "text": "Use clear file names and consistent dates. Keep earlier versions and note where the original documents are stored."
+        },
+        {
+          "heading": "Questions to discuss",
+          "text": "Flag missing documents and upcoming dates. Ask how to share sensitive materials."
+        }
+      ]
+    },
+    {
+      "slug": "commercial-contract-records",
+      "notice": "Draft general legal information. Seek advice on your specific circumstances.",
+      "sections": [
+        {
+          "heading": "Start with the essentials",
+          "text": "Organize drafts, approvals, signed agreements and amendments."
+        },
+        {
+          "heading": "Organize the record",
+          "text": "Use clear file names and consistent dates. Keep earlier versions and note where the original documents are stored."
+        },
+        {
+          "heading": "Questions to discuss",
+          "text": "Flag missing documents and upcoming dates. Ask how to share sensitive materials."
+        }
+      ]
+    },
+    {
+      "slug": "organize-dispute-documents",
+      "notice": "Draft general legal information. Seek advice on your specific circumstances.",
+      "sections": [
+        {
+          "heading": "Start with the essentials",
+          "text": "Build a chronology that links events to supporting records."
+        },
+        {
+          "heading": "Organize the record",
+          "text": "Use clear file names and consistent dates. Keep earlier versions and note where the original documents are stored."
+        },
+        {
+          "heading": "Questions to discuss",
+          "text": "Flag missing documents and upcoming dates. Ask how to share sensitive materials."
+        }
+      ]
+    },
+    {
+      "slug": "privacy-questions",
+      "notice": "Draft general legal information. Seek advice on your specific circumstances.",
+      "sections": [
+        {
+          "heading": "Start with the essentials",
+          "text": "Identify what information is collected and who can access it."
+        },
+        {
+          "heading": "Organize the record",
+          "text": "Use clear file names and consistent dates. Keep earlier versions and note where the original documents are stored."
+        },
+        {
+          "heading": "Questions to discuss",
+          "text": "Flag missing documents and upcoming dates. Ask how to share sensitive materials."
+        }
+      ]
+    }
+  ],
+  "faq": {
+    "title": "Frequently Asked Questions",
+    "description": "Find information about enquiries and initial discussions.",
+    "image": {
+      "src": "/images/bookshelf.webp",
+      "alt": "Shelves of legal reference books"
+    },
+    "eyebrow": "Common questions",
+    "items": [
+      {
+        "category": "General",
+        "question": "What happens during an initial consultation?",
+        "answer": "The discussion usually covers your circumstances, key documents and possible next steps."
+      },
+      {
+        "category": "Consultation",
+        "question": "Does an enquiry confirm an appointment?",
+        "answer": "An appointment is arranged separately after the firm responds."
+      },
+      {
+        "category": "Consultation",
+        "question": "What should I bring to the first meeting?",
+        "answer": "Prepare a short chronology, note any upcoming dates and list the documents you have."
+      },
+      {
+        "category": "Corporate",
+        "question": "What helps with a contract review?",
+        "answer": "Bring the current draft, earlier versions and correspondence about the main terms."
+      },
+      {
+        "category": "Family",
+        "question": "Can I ask about family arrangements?",
+        "answer": "Describe the issue in general terms and ask how a private discussion could be arranged."
+      },
+      {
+        "category": "Criminal",
+        "question": "What if my matter has an urgent date?",
+        "answer": "Give the date when enquiring and seek timely advice through an appropriate channel."
+      },
+      {
+        "category": "General",
+        "question": "Should I send confidential documents through the site?",
+        "answer": "Keep your enquiry brief and ask for an appropriate channel for sensitive material."
+      },
+      {
+        "category": "Consultation",
+        "question": "When are fees discussed?",
+        "answer": "Ask about consultation fees and the likely scope of work before agreeing to an engagement."
+      }
+    ]
+  },
+  "consultation": {
+    "title": "Legal Consultation",
+    "description": "Request an initial discussion by telling us a little about the matter.",
+    "image": {
+      "src": "/images/document-signing.webp",
+      "alt": "Hand signing a document at a desk"
+    },
+    "notice": "Submitting this form sends a request only. An appointment and attorney–client relationship require separate confirmation and agreement.",
+    "privacy": "I have read the draft privacy policy and consent to processing this enquiry.",
+    "options": ["In person", "Video call", "Phone"],
+    "submit": "Submit consultation request",
+    "eyebrow": "Request a Consultation",
+    "intro": {
+      "eyebrow": "Before You Begin",
+      "title": "Request an initial discussion.",
+      "points": [
+        "Choose the practice area and a preferred date and time.",
+        "Share a short outline — avoid confidential details.",
+        "Our office will contact you to confirm availability."
+      ]
+    }
+  },
+  "contact": {
+    "title": "Contact Us",
+    "description": "Office information and enquiries for Justice & Co.",
+    "image": {
+      "src": "/images/office-interior.webp",
+      "alt": "Conference room in a modern law office"
+    },
+    "eyebrow": "Contact",
+    "office": {
+      "address": "Office address pending verification",
+      "email": "enquiries@justice-co.example",
+      "phone": "Phone number pending verification",
+      "hours": "Office hours pending verification",
+      "mapUrl": ""
+    },
+    "submit": "Submit enquiry",
+    "labels": {
+      "name": "Full name",
+      "email": "Email address",
+      "phone": "Phone number",
+      "practice": "Practice area",
+      "message": "Brief message",
+      "date": "Preferred date",
+      "time": "Preferred time",
+      "format": "Consultation type",
+      "address": "Office address",
+      "hours": "Office hours"
+    },
+    "messageHint": "Please omit confidential details and attachments.",
+    "unavailable": "Online enquiries are currently unavailable.",
+    "section": {
+      "eyebrow": "Reach Our Office",
+      "title": "Speak with our office.",
+      "description": "Send a brief enquiry and our team will respond to arrange a suitable time. Please do not include confidential details in this form."
+    }
+  },
+  "privacyPolicy": {
+    "title": "Privacy Policy",
+    "description": "Draft for professional review.",
+    "image": {
+      "src": "/images/library-hall.webp",
+      "alt": "Long library hall lined with books"
+    },
+    "updated": "12 December 2026",
+    "sections": [
+      {
+        "heading": "Information you provide",
+        "text": "The enquiry form requests contact details and a brief description."
+      },
+      {
+        "heading": "Use of information",
+        "text": "Enquiries may be used to respond, check conflicts and arrange a discussion."
+      },
+      {
+        "heading": "Storage and retention",
+        "text": "Confirm retention, processors and access controls before launch."
+      }
+    ]
+  },
+  "termsConditions": {
+    "title": "Terms & Conditions",
+    "description": "Draft for professional review.",
+    "image": {
+      "src": "/images/library-hall.webp",
+      "alt": "Long library hall lined with books"
+    },
+    "updated": "12 December 2026",
+    "sections": [
+      {
+        "heading": "Scope of the website",
+        "text": "This draft provides general information about the firm and its areas of work."
+      },
+      {
+        "heading": "Engagement",
+        "text": "Formal engagement requires conflict checks, mutual agreement and written terms."
+      },
+      {
+        "heading": "External websites",
+        "text": "External resources are subject to their own terms and privacy practices."
+      }
+    ]
+  },
+  "ui": {
+    "header": {
+      "resources": "Resources",
+      "openMenu": "Open menu",
+      "closeMenu": "Close menu",
+      "viewAllPractice": "All practice areas"
+    },
+    "footer": {
+      "quickLinks": "Quick Links",
+      "practiceAreas": "Practice Areas",
+      "contact": "Contact",
+      "backToTop": "Back to top",
+      "follow": "Follow"
+    },
+    "hero": {
+      "scroll": "Scroll to explore",
+      "previous": "Previous slide",
+      "next": "Next slide",
+      "carouselLabel": "Justice & Co. introduction",
+      "slide": "Slide"
+    },
+    "cards": {
+      "illustrative": "Illustrative",
+      "readMore": "Read More"
+    },
+    "directory": {
+      "featured": "Featured article",
+      "recent": "Recent articles",
+      "all": "All articles",
+      "searchName": "Search by name or specialization",
+      "searchTopic": "Search by title or topic",
+      "searchQuestions": "Search questions",
+      "category": "Category",
+      "allCategories": "All categories",
+      "result": "result",
+      "results": "results",
+      "question": "question",
+      "questions": "questions",
+      "empty": "No results match your search.",
+      "emptyQuestions": "No questions match your search.",
+      "pages": "Result pages",
+      "page": "Page"
+    },
+    "detail": {
+      "onThisPage": "On this page",
+      "practiceArea": "Practice area",
+      "relatedArticles": "Related articles",
+      "relatedAttorneys": "Related attorneys",
+      "relatedCases": "Related case studies",
+      "shareLinkedIn": "Share on LinkedIn",
+      "shareEmail": "Share by email",
+      "share": "Share this article",
+      "enquiry": "Send an enquiry",
+      "enquiryText": "Use the form below to request a discussion. Please keep details brief and omit confidential information.",
+      "services": "Legal services offered",
+      "assistance": "Key areas of assistance",
+      "faqs": "Frequently asked questions",
+      "otherAreas": "Other practice areas",
+      "needHelp": "Need guidance?",
+      "needHelpText": "Request an initial discussion about your matter.",
+      "ourAttorneys": "Our attorneys",
+      "relatedAreas": "Related practice areas",
+      "requestConsultation": "Request a consultation",
+      "lastUpdated": "Last updated",
+      "officeLocation": "Office location",
+      "profileNotice": "Demonstration profile. Real credentials to be supplied and verified."
+    },
+    "form": {
+      "selectPractice": "Select a practice area",
+      "selectFormat": "Select a consultation type",
+      "sending": "Preparing…",
+      "privacyLink": "Read the privacy policy",
+      "required": "Required",
+      "invalid": "Please check the highlighted fields and try again.",
+      "pastDate": "Please choose a preferred date from today onwards.",
+      "opened": "Your email application has opened with this enquiry. It is sent only when you send that email.",
+      "notConfigured": "Online enquiries are not yet configured for this demonstration website. Please use the office details once they are verified."
+    },
+    "notFound": {
+      "code": "404"
+    }
+  },
+  "testimonials": {
+    "title": "Client Testimonials",
+    "description": "Reflections on how clients describe working with Justice & Co. — the communication, care and clarity behind every matter.",
+    "eyebrow": "Testimonials",
+    "image": {
+      "src": "/images/hero-library.webp",
+      "alt": "Classical law library with marble busts"
+    },
+    "intro": {
+      "eyebrow": "Client Voices",
+      "title": "What clients say about working with us.",
+      "description": "Hover over a card to read each reflection. These are illustrative, anonymised examples for this demonstration website."
+    },
+    "notice": "Illustrative content. These testimonials are fictional demonstration text with stock photographs. Publishing client testimonials may be restricted under the Bar Council of India Rules — obtain professional review before use.",
+    "ratingLabel": "out of 5 stars",
+    "items": [
+      {
+        "name": "Priya Nair",
+        "role": "Small Business Owner",
+        "practice": "Corporate & Business Law",
+        "rating": 5,
+        "quote": "Setting up our partnership agreement felt overwhelming until the team walked us through every clause in plain language. We always knew what was happening and why.",
+        "image": {
+          "src": "/images/testimonial-01.webp",
+          "alt": "Stock portrait representing Priya Nair"
+        }
+      },
+      {
+        "name": "Rahul Verma",
+        "role": "Software Engineer",
+        "practice": "Cyber & Technology Law",
+        "rating": 5,
+        "quote": "I needed help understanding a data-sharing contract. The explanations were clear, patient and practical, and my questions were answered promptly at every stage.",
+        "image": {
+          "src": "/images/testimonial-02.webp",
+          "alt": "Stock portrait representing Rahul Verma"
+        }
+      },
+      {
+        "name": "Ayesha Khan",
+        "role": "Architect",
+        "practice": "Real Estate & Property Law",
+        "rating": 5,
+        "quote": "Reviewing the title documents for our first home was handled carefully and calmly. The checklist they shared made a stressful process feel organised.",
+        "image": {
+          "src": "/images/testimonial-03.webp",
+          "alt": "Stock portrait representing Ayesha Khan"
+        }
+      },
+      {
+        "name": "Sameer Joshi",
+        "role": "Operations Director",
+        "practice": "Employment & Labour Law",
+        "rating": 4,
+        "quote": "Our workplace policies needed a thorough review. The advice was measured, well-documented and sensitive to both our team and our obligations.",
+        "image": {
+          "src": "/images/testimonial-04.webp",
+          "alt": "Stock portrait representing Sameer Joshi"
+        }
+      },
+      {
+        "name": "Neha Kapoor",
+        "role": "Doctor",
+        "practice": "Family & Divorce Law",
+        "rating": 5,
+        "quote": "During a very difficult time, I was treated with discretion and genuine respect. Every option was explained honestly, without pressure.",
+        "image": {
+          "src": "/images/testimonial-05.webp",
+          "alt": "Stock portrait representing Neha Kapoor"
+        }
+      },
+      {
+        "name": "Arvind Menon",
+        "role": "Retired Banker",
+        "practice": "Taxation Law",
+        "rating": 5,
+        "quote": "A tax notice had worried me for weeks. The team reviewed my records methodically and explained the next steps in a way I could finally understand.",
+        "image": {
+          "src": "/images/testimonial-06.webp",
+          "alt": "Stock portrait representing Arvind Menon"
+        }
+      },
+      {
+        "name": "Fatima Sheikh",
+        "role": "Fashion Designer",
+        "practice": "Intellectual Property Law",
+        "rating": 5,
+        "quote": "They helped me understand how to protect my label and designs. The guidance on trademarks was thorough and refreshingly straightforward.",
+        "image": {
+          "src": "/images/testimonial-07.webp",
+          "alt": "Stock portrait representing Fatima Sheikh"
+        }
+      },
+      {
+        "name": "Daniel D'Souza",
+        "role": "Restaurant Owner",
+        "practice": "Civil Litigation",
+        "rating": 4,
+        "quote": "When a supplier dispute arose, they helped me organise every invoice and email into a clear timeline. I always felt informed and prepared.",
+        "image": {
+          "src": "/images/testimonial-08.webp",
+          "alt": "Stock portrait representing Daniel D'Souza"
+        }
+      },
+      {
+        "name": "Kavya Reddy",
+        "role": "Product Manager",
+        "practice": "Immigration Law",
+        "rating": 5,
+        "quote": "Preparing my visa documents was meticulous. Each requirement was listed clearly, and they reviewed everything before submission.",
+        "image": {
+          "src": "/images/testimonial-09.webp",
+          "alt": "Stock portrait representing Kavya Reddy"
+        }
+      },
+      {
+        "name": "Vikas Gupta",
+        "role": "Start-up Founder",
+        "practice": "Corporate & Business Law",
+        "rating": 5,
+        "quote": "From incorporation to our first shareholder agreement, the advice was practical and focused on what mattered for our business.",
+        "image": {
+          "src": "/images/testimonial-10.webp",
+          "alt": "Stock portrait representing Vikas Gupta"
+        }
+      },
+      {
+        "name": "Ishita Banerjee",
+        "role": "Teacher",
+        "practice": "Family & Divorce Law",
+        "rating": 5,
+        "quote": "I appreciated how carefully they listened. Mediation was explored first, and every conversation was handled with compassion and clarity.",
+        "image": {
+          "src": "/images/testimonial-11.webp",
+          "alt": "Stock portrait representing Ishita Banerjee"
+        }
+      },
+      {
+        "name": "Harpreet Singh",
+        "role": "Transport Contractor",
+        "practice": "Criminal Defense",
+        "rating": 5,
+        "quote": "I was anxious about a police notice. They explained my rights and the procedure calmly, and kept me updated before every date.",
+        "image": {
+          "src": "/images/testimonial-12.webp",
+          "alt": "Stock portrait representing Harpreet Singh"
+        }
+      },
+      {
+        "name": "Ananya Rao",
+        "role": "Marketing Consultant",
+        "practice": "Cyber & Technology Law",
+        "rating": 4,
+        "quote": "Our privacy policy and terms needed rewriting. The team translated complex requirements into documents our customers can actually read.",
+        "image": {
+          "src": "/images/testimonial-13.webp",
+          "alt": "Stock portrait representing Ananya Rao"
+        }
+      },
+      {
+        "name": "Karan Malhotra",
+        "role": "Real Estate Developer",
+        "practice": "Real Estate & Property Law",
+        "rating": 5,
+        "quote": "Their due diligence on a land parcel was detailed and well-organised. Risks were flagged early and explained in practical terms.",
+        "image": {
+          "src": "/images/testimonial-14.webp",
+          "alt": "Stock portrait representing Karan Malhotra"
+        }
+      },
+      {
+        "name": "Rohit Sharma",
+        "role": "Graduate Student",
+        "practice": "Immigration Law",
+        "rating": 5,
+        "quote": "As a first-time applicant, I had many questions. Every one was answered patiently, and the document checklist made the process manageable.",
+        "image": {
+          "src": "/images/testimonial-15.webp",
+          "alt": "Stock portrait representing Rohit Sharma"
+        }
+      }
+    ],
+    "form": {
+      "eyebrow": "Share Your Experience",
+      "title": "Leave a testimonial.",
+      "description": "Tell us about your experience working with our office. Please do not include confidential details about your matter.",
+      "labels": {
+        "name": "Full name",
+        "rating": "Your rating",
+        "comment": "Your comment"
+      },
+      "ratingOption": "star",
+      "ratingOptions": "stars",
+      "commentHint": "Between 20 and 600 characters.",
+      "consent": "I agree that this comment may be reviewed before any use.",
+      "submit": "Submit Testimonial",
+      "sending": "Preparing…",
+      "invalid": "Please add your name, choose a rating and write a comment of at least 20 characters.",
+      "opened": "Your email application has opened with this testimonial. It is sent only when you send that email.",
+      "notConfigured": "Testimonial submissions are not yet configured for this demonstration website."
+    }
+  }
+}
+

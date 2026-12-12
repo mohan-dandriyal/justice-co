@@ -1,4 +1,4 @@
-import { contact } from "@/data/template.json";
+import { contact } from "@/data/template-app.json";
 import { Clock, Mail, MapPin, Phone } from "lucide-react";
 import { Photo } from "@/components/common/Photo";
 

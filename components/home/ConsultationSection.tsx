@@ -1,4 +1,4 @@
-import { home } from "@/data/template.json";
+import { home } from "@/data/template-app.json";
 import { Container } from "@/components/common/Container";
 import { Photo } from "@/components/common/Photo";
 import { PrimaryButton } from "@/components/common/PrimaryButton";

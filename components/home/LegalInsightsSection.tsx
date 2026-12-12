@@ -1,4 +1,4 @@
-import { blog as content, home } from "@/data/template.json";
+import { blog as content, home } from "@/data/template-app.json";
 import { Container } from "@/components/common/Container";
 import { PrimaryButton } from "@/components/common/PrimaryButton";
 import { Reveal, RevealGroup, RevealItem } from "@/components/common/Reveal";

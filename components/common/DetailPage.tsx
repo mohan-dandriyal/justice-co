@@ -1,4 +1,4 @@
-import { ui } from "@/data/template.json";
+import { ui } from "@/data/template-app.json";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { ArrowUpRight, Mail, Share2 } from "lucide-react";

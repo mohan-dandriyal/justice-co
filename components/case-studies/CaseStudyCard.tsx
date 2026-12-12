@@ -1,4 +1,4 @@
-import { caseStudies as cases } from "@/data/template.json";
+import { caseStudies as cases } from "@/data/template-app.json";
 import { EntryCard } from "@/components/common/EntryCard";
 import type { Entry } from "@/types/content";
 

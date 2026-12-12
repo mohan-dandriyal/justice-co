@@ -1,7 +1,6 @@
 @import "tailwindcss";
 @import "./styles/home.css";
 @import "./styles/inner.css";
-@import "./styles/testimonials.css";
 
 /* ==========================================================================
    Justice & Co. — design tokens
@@ -707,6 +706,13 @@ body.menu-open .site-header {
    Responsive: header & footer
    ========================================================================== */
 @media (max-width: 1200px) {
+  .header-controls {
+    margin-left: auto;
+  }
+  .header-inner {
+    justify-content: space-between;
+  }
+
   .menu-toggle {
     display: inline-grid !important;
   }

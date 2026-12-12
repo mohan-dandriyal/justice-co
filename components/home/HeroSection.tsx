@@ -152,7 +152,8 @@ export function HeroSection({
           <span className="scroll-line" aria-hidden="true" />
           {labels.scroll}
         </a>
-        <div className="slide-indicators" role="group" aria-label={labels.carouselLabel}>
+      <div className="sm:flex hidden">
+          <div className="slide-indicators hidden" role="group" aria-label={labels.carouselLabel}>
           {slides.map(({ title }, position) => (
             <button
               key={title}
@@ -176,6 +177,7 @@ export function HeroSection({
             </button>
           ))}
         </div>
+      </div>
         <div className="hero-arrows">
           <button
             type="button"

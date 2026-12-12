@@ -7,7 +7,7 @@ import {
   caseStudyDetails as caseDetails,
   blog,
   blogDetails,
-} from "@/data/template.json";
+} from "@/data/template-app.json";
 import type { Collection, Detail, Entry } from "@/types/content";
 
 export const directories = {

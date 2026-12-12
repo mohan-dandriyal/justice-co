@@ -1,4 +1,4 @@
-import { common as brand, practiceAreas as practice, contact, ui } from "@/data/template.json";
+import { common as brand, practiceAreas as practice, contact, ui } from "@/data/template-app.json";
 import Link from "next/link";
 import { Clock, Mail, MapPin, Phone } from "lucide-react";
 import { Brand } from "./Brand";

@@ -1,4 +1,4 @@
-import { home } from "@/data/template.json";
+import { home } from "@/data/template-app.json";
 import { Container } from "@/components/common/Container";
 import { Reveal, RevealGroup, RevealItem } from "@/components/common/Reveal";
 import { SectionHeader } from "@/components/common/SectionHeader";

@@ -1,4 +1,4 @@
-import { blog } from "@/data/template.json";
+import { blog } from "@/data/template-app.json";
 import { EntryCard } from "@/components/common/EntryCard";
 import type { Entry } from "@/types/content";
 

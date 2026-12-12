@@ -1,4 +1,4 @@
-import { termsConditions as policy } from "@/data/template.json";
+import { termsConditions as policy } from "@/data/template-app.json";
 import { PolicyPage } from "@/components/common/PolicyPage";
 import { pageMetadata } from "@/lib/seo";
 

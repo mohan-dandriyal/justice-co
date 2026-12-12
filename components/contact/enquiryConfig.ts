@@ -1,4 +1,4 @@
-import { contact, consultation, practiceAreas, ui } from "@/data/template.json";
+import { contact, consultation, practiceAreas, ui } from "@/data/template-app.json";
 import type { EnquiryConfig } from "./EnquiryForm";
 
 export function enquiryConfig(kind: "contact" | "consultation"): EnquiryConfig {

@@ -1,4 +1,4 @@
-import { common as brand, whyChooseUs as content } from "@/data/template.json";
+import { common as brand, whyChooseUs as content } from "@/data/template-app.json";
 import { Container } from "@/components/common/Container";
 import { Photo } from "@/components/common/Photo";
 import { PrimaryButton } from "@/components/common/PrimaryButton";

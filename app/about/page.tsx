@@ -1,4 +1,4 @@
-import { about as content } from "@/data/template.json";
+import { about as content } from "@/data/template-app.json";
 import { FirmOverview } from "@/components/about/FirmOverview";
 import { InnerPageBanner } from "@/components/common/InnerPageBanner";
 import { AttorneysSection } from "@/components/home/AttorneysSection";

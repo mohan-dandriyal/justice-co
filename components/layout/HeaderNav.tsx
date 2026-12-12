@@ -12,7 +12,6 @@ import type { LinkItem } from "@/types/content";
 export interface HeaderData {
   links: LinkItem[];
   resources: LinkItem[];
-  contactLinks: LinkItem[];
   practiceLinks: LinkItem[];
   consultation: LinkItem;
   labels: {
@@ -24,7 +23,7 @@ export interface HeaderData {
 }
 
 function Navigation({ path, data }: { path: string; data: HeaderData }) {
-  const { links, resources, contactLinks, practiceLinks, consultation, labels } = data;
+  const { links, resources, practiceLinks, consultation, labels } = data;
   const [mobile, setMobile] = useState(false);
   const [open, setOpen] = useState("");
   const mobileToggle = useRef<HTMLButtonElement>(null);
@@ -121,8 +120,6 @@ function Navigation({ path, data }: { path: string; data: HeaderData }) {
           <div key={href} className="nav-item">
             {href === "/practice-areas" ? (
               dropdown("practice", label, href, practiceLinks)
-            ) : href === "/contact" ? (
-              dropdown("contact", label, undefined, contactLinks)
             ) : (
               <Link
                 onClick={close}

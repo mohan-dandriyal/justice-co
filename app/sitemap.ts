@@ -1,4 +1,4 @@
-import { common as brand } from "@/data/template.json";
+import { common as brand } from "@/data/template-app.json";
 import type { MetadataRoute } from "next";
 import { directories } from "@/lib/content";
 import { siteUrl } from "@/lib/seo";

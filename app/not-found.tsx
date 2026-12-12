@@ -1,4 +1,4 @@
-import { common, ui } from "@/data/template.json";
+import { common, ui } from "@/data/template-app.json";
 import { Container } from "@/components/common/Container";
 import { PrimaryButton } from "@/components/common/PrimaryButton";
 

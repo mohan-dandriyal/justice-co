@@ -1,4 +1,5 @@
-import { contact, testimonials as content } from "@/data/template.json";
+import "../styles/testimonials.css";
+import { contact, testimonials as content } from "@/data/template-app.json";
 import { Container } from "@/components/common/Container";
 import { InnerPageBanner } from "@/components/common/InnerPageBanner";
 import { Reveal } from "@/components/common/Reveal";
