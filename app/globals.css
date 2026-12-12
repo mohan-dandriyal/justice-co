@@ -1,6 +1,7 @@
 @import "tailwindcss";
 @import "./styles/home.css";
 @import "./styles/inner.css";
+@import "./styles/testimonials.css";
 
 /* ==========================================================================
    Justice & Co. — design tokens
@@ -28,24 +29,11 @@
   --sans: "Inter Variable", Inter, system-ui, -apple-system, "Segoe UI", sans-serif;
   --gutter: clamp(1.25rem, 4.5vw, 4rem);
   --header-height: 88px;
-  --section-space: clamp(4.5rem, 9vw, 8.5rem);
+  --section-space: clamp(3.25rem, 6vw, 5.5rem);
   --ease: cubic-bezier(0.22, 1, 0.36, 1);
   color-scheme: light;
 }
 
-[data-theme="dark"] {
-  --bg: #050d1c;
-  --bg-alt: #071329;
-  --surface: #0b1830;
-  --heading: #f8f6f1;
-  --text: #c3cad6;
-  --muted: #98a2b3;
-  --line: rgb(255 255 255 / 0.1);
-  --line-gold: rgb(229 192 120 / 0.3);
-  --accent: var(--gold-light);
-  --shadow: 0 30px 60px -30px rgb(0 0 0 / 0.6);
-  color-scheme: dark;
-}
 
 /* ==========================================================================
    Base
@@ -67,9 +55,6 @@ body {
   -webkit-font-smoothing: antialiased;
   text-rendering: optimizeLegibility;
   overflow-x: clip;
-  transition:
-    background-color 300ms,
-    color 300ms;
 }
 body.menu-open {
   overflow: hidden;
@@ -114,7 +99,7 @@ h1 {
   line-height: 1.08;
 }
 h2 {
-  font-size: clamp(2rem, 3.6vw, 3.1rem);
+  font-size: clamp(1.85rem, 3.2vw, 2.75rem);
   line-height: 1.14;
 }
 h3 {
@@ -177,7 +162,7 @@ svg {
 /* Section headings */
 .section-header {
   max-width: 720px;
-  margin-bottom: clamp(2.5rem, 4vw, 3.5rem);
+  margin-bottom: clamp(1.75rem, 3vw, 2.5rem);
 }
 .section-header.is-center {
   margin-inline: auto;
@@ -236,7 +221,7 @@ svg {
   grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr);
   gap: 2rem clamp(2rem, 6vw, 6rem);
   align-items: end;
-  margin-bottom: clamp(2.5rem, 5vw, 4rem);
+  margin-bottom: clamp(1.75rem, 3.5vw, 2.75rem);
 }
 .split-heading .section-header {
   margin: 0;

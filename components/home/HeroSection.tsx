@@ -1,7 +1,7 @@
 "use client";
 
 import { AnimatePresence, motion, useReducedMotion } from "motion/react";
-import { ArrowLeft, ArrowRight, Pause, Play } from "lucide-react";
+import { ArrowLeft, ArrowRight } from "lucide-react";
 import Image from "next/image";
 import { Fragment, useEffect, useState } from "react";
 import { Container } from "@/components/common/Container";
@@ -23,8 +23,6 @@ interface HeroLabels {
   scroll: string;
   previous: string;
   next: string;
-  pause: string;
-  play: string;
   carouselLabel: string;
   slide: string;
 }
@@ -39,11 +37,10 @@ export function HeroSection({
   labels: HeroLabels;
 }) {
   const [index, setIndex] = useState(0);
-  const [paused, setPaused] = useState(false);
   const reducedMotion = useReducedMotion();
   const slide = slides[index];
   const camera = cameras[index % cameras.length];
-  const playing = !paused && !reducedMotion && slides.length > 1;
+  const playing = !reducedMotion && slides.length > 1;
 
   useEffect(() => {
     if (!playing) return;
@@ -195,14 +192,6 @@ export function HeroSection({
             aria-label={labels.next}
           >
             <ArrowRight size={17} strokeWidth={1.6} />
-          </button>
-          <button
-            type="button"
-            className="icon-button hero-autoplay"
-            onClick={() => setPaused(!paused)}
-            aria-label={paused ? labels.play : labels.pause}
-          >
-            {paused ? <Play size={15} /> : <Pause size={15} />}
           </button>
         </div>
       </Container>

@@ -7,12 +7,12 @@ import { AnimatePresence, motion } from "motion/react";
 import { useEffect, useRef, useState, type ReactNode } from "react";
 import { Container } from "@/components/common/Container";
 import { PrimaryButton } from "@/components/common/PrimaryButton";
-import { ThemeToggle } from "@/components/common/ThemeToggle";
 import type { LinkItem } from "@/types/content";
 
 export interface HeaderData {
   links: LinkItem[];
   resources: LinkItem[];
+  contactLinks: LinkItem[];
   practiceLinks: LinkItem[];
   consultation: LinkItem;
   labels: {
@@ -20,13 +20,11 @@ export interface HeaderData {
     openMenu: string;
     closeMenu: string;
     viewAllPractice: string;
-    lightTheme: string;
-    darkTheme: string;
   };
 }
 
 function Navigation({ path, data }: { path: string; data: HeaderData }) {
-  const { links, resources, practiceLinks, consultation, labels } = data;
+  const { links, resources, contactLinks, practiceLinks, consultation, labels } = data;
   const [mobile, setMobile] = useState(false);
   const [open, setOpen] = useState("");
   const mobileToggle = useRef<HTMLButtonElement>(null);
@@ -123,6 +121,8 @@ function Navigation({ path, data }: { path: string; data: HeaderData }) {
           <div key={href} className="nav-item">
             {href === "/practice-areas" ? (
               dropdown("practice", label, href, practiceLinks)
+            ) : href === "/contact" ? (
+              dropdown("contact", label, undefined, contactLinks)
             ) : (
               <Link
                 onClick={close}
@@ -142,7 +142,6 @@ function Navigation({ path, data }: { path: string; data: HeaderData }) {
         </div>
       </nav>
       <div className="header-controls">
-        <ThemeToggle lightLabel={labels.lightTheme} darkLabel={labels.darkTheme} />
         <div className="desktop-consult">
           <PrimaryButton link={consultation} />
         </div>

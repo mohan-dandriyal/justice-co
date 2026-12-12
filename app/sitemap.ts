@@ -7,6 +7,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const pages = [
     ...brand.links,
     ...brand.resources,
+    ...brand.contactMenu,
     ...brand.legal,
     brand.consultation,
     brand.why,

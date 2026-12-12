@@ -21,8 +21,6 @@ export const viewport: Viewport = {
   themeColor: "#071329",
 };
 
-const themeScript = `try{var t=localStorage.getItem("theme");if(t==="dark"||t==="light")document.documentElement.dataset.theme=t}catch(e){}`;
-
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
   const schema = {
     "@context": "https://schema.org",
@@ -35,10 +33,7 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
   };
 
   return (
-    <html lang="en" suppressHydrationWarning>
-      <head>
-        <script dangerouslySetInnerHTML={{ __html: themeScript }} />
-      </head>
+    <html lang="en">
       <body id="top">
         <a href="#main" className="skip-link">
           Skip to content

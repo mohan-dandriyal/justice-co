@@ -6,7 +6,7 @@
   isolation: isolate;
   display: flex;
   align-items: flex-end;
-  min-height: clamp(440px, 46vw, 560px);
+  min-height: clamp(380px, 38vw, 480px);
   overflow: hidden;
   background: var(--deep);
   color: #fff;
@@ -149,11 +149,6 @@
   background: var(--navy);
   border-color: var(--navy);
   color: var(--gold-light);
-}
-[data-theme="dark"] .category-filter button[aria-pressed="true"] {
-  background: var(--gold);
-  border-color: var(--gold);
-  color: var(--deep);
 }
 .result-count {
   margin-bottom: 2rem;

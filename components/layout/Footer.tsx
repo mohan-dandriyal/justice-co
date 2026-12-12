@@ -38,7 +38,9 @@ export function Footer() {
           </div>
           <div>
             <h2>{ui.footer.quickLinks}</h2>
-            <FooterLinks links={[...brand.links, brand.why, ...brand.resources]} />
+            <FooterLinks
+              links={[...brand.links, brand.why, ...brand.resources, brand.contactMenu[1]]}
+            />
           </div>
           <div>
             <h2>{ui.footer.practiceAreas}</h2>

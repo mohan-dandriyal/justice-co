@@ -52,7 +52,7 @@
 }
 .hero-copy {
   max-width: 820px;
-  min-height: clamp(330px, 34vw, 430px);
+  min-height: clamp(270px, 27vw, 340px);
   display: flex;
   align-items: flex-end;
 }
@@ -60,7 +60,7 @@
   margin-top: 1.5rem;
   max-width: 13ch;
   color: #fff;
-  font-size: clamp(2.8rem, 6.2vw, 5.6rem);
+  font-size: clamp(2.3rem, 4.6vw, 4.1rem);
   font-weight: 500;
   line-height: 1.05;
   letter-spacing: -0.02em;
@@ -81,10 +81,10 @@
   font-style: italic;
 }
 .hero-description {
-  margin-top: 1.6rem;
-  max-width: 520px;
+  margin-top: 1.25rem;
+  max-width: 500px;
   color: rgb(255 255 255 / 0.78);
-  font-size: clamp(1rem, 1.3vw, 1.15rem);
+  font-size: clamp(0.95rem, 1.15vw, 1.05rem);
   line-height: 1.8;
 }
 .hero-content .button-group {
@@ -268,8 +268,8 @@
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 1.75rem 2rem;
-  margin: 2.5rem 0;
-  padding-top: 2.5rem;
+  margin: 2rem 0;
+  padding-top: 2rem;
   border-top: 1px solid var(--line);
 }
 .value-item {
@@ -519,7 +519,7 @@
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 0;
-  margin-bottom: 2.75rem;
+  margin-bottom: 2.25rem;
   border-top: 1px solid var(--line);
   border-left: 1px solid var(--line);
 }
@@ -1019,7 +1019,7 @@
   isolation: isolate;
   display: grid;
   align-items: center;
-  min-height: clamp(460px, 48vw, 600px);
+  min-height: clamp(400px, 40vw, 500px);
   overflow: hidden;
 }
 .consultation-bg {
@@ -1037,7 +1037,7 @@
     linear-gradient(0deg, rgb(5 13 28 / 0.4), rgb(5 13 28 / 0.4));
 }
 .consultation-copy {
-  padding-block: 5rem;
+  padding-block: 4rem;
   text-align: center;
 }
 .consultation-inner {
@@ -1154,9 +1154,6 @@
   .slide-indicators {
     gap: 0.75rem;
   }
-  .hero-autoplay {
-    display: none !important;
-  }
   .hero-copy {
     min-height: 0;
   }
@@ -1201,9 +1198,6 @@
   }
 }
 @media (prefers-reduced-motion: reduce) {
-  .hero .hero-autoplay {
-    display: none;
-  }
   .scroll-line::after {
     animation: none;
   }

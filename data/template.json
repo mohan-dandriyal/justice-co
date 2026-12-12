@@ -77,7 +77,17 @@
       "prefix": "Powered by",
       "label": "Lestow",
       "href": "https://www.lestow.com/"
-    }
+    },
+    "contactMenu": [
+      {
+        "label": "Contact Us",
+        "href": "/contact"
+      },
+      {
+        "label": "Testimonials",
+        "href": "/testimonials"
+      }
+    ]
   },
   "home": {
     "title": "Legal Excellence. Trusted Representation.",
@@ -1580,9 +1590,7 @@
       "resources": "Resources",
       "openMenu": "Open menu",
       "closeMenu": "Close menu",
-      "viewAllPractice": "All practice areas",
-      "lightTheme": "Switch to light theme",
-      "darkTheme": "Switch to dark theme"
+      "viewAllPractice": "All practice areas"
     },
     "footer": {
       "quickLinks": "Quick Links",
@@ -1595,8 +1603,6 @@
       "scroll": "Scroll to explore",
       "previous": "Previous slide",
       "next": "Next slide",
-      "pause": "Pause autoplay",
-      "play": "Resume autoplay",
       "carouselLabel": "Justice & Co. introduction",
       "slide": "Slide"
     },
@@ -1659,6 +1665,208 @@
     },
     "notFound": {
       "code": "404"
+    }
+  },
+  "testimonials": {
+    "title": "Client Testimonials",
+    "description": "Reflections on how clients describe working with Justice & Co. — the communication, care and clarity behind every matter.",
+    "eyebrow": "Testimonials",
+    "image": {
+      "src": "/images/hero-library.webp",
+      "alt": "Classical law library with marble busts"
+    },
+    "intro": {
+      "eyebrow": "Client Voices",
+      "title": "What clients say about working with us.",
+      "description": "Hover over a card to read each reflection. These are illustrative, anonymised examples for this demonstration website."
+    },
+    "notice": "Illustrative content. These testimonials are fictional demonstration text with stock photographs. Publishing client testimonials may be restricted under the Bar Council of India Rules — obtain professional review before use.",
+    "ratingLabel": "out of 5 stars",
+    "items": [
+      {
+        "name": "Priya Nair",
+        "role": "Small Business Owner",
+        "practice": "Corporate & Business Law",
+        "rating": 5,
+        "quote": "Setting up our partnership agreement felt overwhelming until the team walked us through every clause in plain language. We always knew what was happening and why.",
+        "image": {
+          "src": "/images/testimonial-01.webp",
+          "alt": "Stock portrait representing Priya Nair"
+        }
+      },
+      {
+        "name": "Rahul Verma",
+        "role": "Software Engineer",
+        "practice": "Cyber & Technology Law",
+        "rating": 5,
+        "quote": "I needed help understanding a data-sharing contract. The explanations were clear, patient and practical, and my questions were answered promptly at every stage.",
+        "image": {
+          "src": "/images/testimonial-02.webp",
+          "alt": "Stock portrait representing Rahul Verma"
+        }
+      },
+      {
+        "name": "Ayesha Khan",
+        "role": "Architect",
+        "practice": "Real Estate & Property Law",
+        "rating": 5,
+        "quote": "Reviewing the title documents for our first home was handled carefully and calmly. The checklist they shared made a stressful process feel organised.",
+        "image": {
+          "src": "/images/testimonial-03.webp",
+          "alt": "Stock portrait representing Ayesha Khan"
+        }
+      },
+      {
+        "name": "Sameer Joshi",
+        "role": "Operations Director",
+        "practice": "Employment & Labour Law",
+        "rating": 4,
+        "quote": "Our workplace policies needed a thorough review. The advice was measured, well-documented and sensitive to both our team and our obligations.",
+        "image": {
+          "src": "/images/testimonial-04.webp",
+          "alt": "Stock portrait representing Sameer Joshi"
+        }
+      },
+      {
+        "name": "Neha Kapoor",
+        "role": "Doctor",
+        "practice": "Family & Divorce Law",
+        "rating": 5,
+        "quote": "During a very difficult time, I was treated with discretion and genuine respect. Every option was explained honestly, without pressure.",
+        "image": {
+          "src": "/images/testimonial-05.webp",
+          "alt": "Stock portrait representing Neha Kapoor"
+        }
+      },
+      {
+        "name": "Arvind Menon",
+        "role": "Retired Banker",
+        "practice": "Taxation Law",
+        "rating": 5,
+        "quote": "A tax notice had worried me for weeks. The team reviewed my records methodically and explained the next steps in a way I could finally understand.",
+        "image": {
+          "src": "/images/testimonial-06.webp",
+          "alt": "Stock portrait representing Arvind Menon"
+        }
+      },
+      {
+        "name": "Fatima Sheikh",
+        "role": "Fashion Designer",
+        "practice": "Intellectual Property Law",
+        "rating": 5,
+        "quote": "They helped me understand how to protect my label and designs. The guidance on trademarks was thorough and refreshingly straightforward.",
+        "image": {
+          "src": "/images/testimonial-07.webp",
+          "alt": "Stock portrait representing Fatima Sheikh"
+        }
+      },
+      {
+        "name": "Daniel D'Souza",
+        "role": "Restaurant Owner",
+        "practice": "Civil Litigation",
+        "rating": 4,
+        "quote": "When a supplier dispute arose, they helped me organise every invoice and email into a clear timeline. I always felt informed and prepared.",
+        "image": {
+          "src": "/images/testimonial-08.webp",
+          "alt": "Stock portrait representing Daniel D'Souza"
+        }
+      },
+      {
+        "name": "Kavya Reddy",
+        "role": "Product Manager",
+        "practice": "Immigration Law",
+        "rating": 5,
+        "quote": "Preparing my visa documents was meticulous. Each requirement was listed clearly, and they reviewed everything before submission.",
+        "image": {
+          "src": "/images/testimonial-09.webp",
+          "alt": "Stock portrait representing Kavya Reddy"
+        }
+      },
+      {
+        "name": "Vikas Gupta",
+        "role": "Start-up Founder",
+        "practice": "Corporate & Business Law",
+        "rating": 5,
+        "quote": "From incorporation to our first shareholder agreement, the advice was practical and focused on what mattered for our business.",
+        "image": {
+          "src": "/images/testimonial-10.webp",
+          "alt": "Stock portrait representing Vikas Gupta"
+        }
+      },
+      {
+        "name": "Ishita Banerjee",
+        "role": "Teacher",
+        "practice": "Family & Divorce Law",
+        "rating": 5,
+        "quote": "I appreciated how carefully they listened. Mediation was explored first, and every conversation was handled with compassion and clarity.",
+        "image": {
+          "src": "/images/testimonial-11.webp",
+          "alt": "Stock portrait representing Ishita Banerjee"
+        }
+      },
+      {
+        "name": "Harpreet Singh",
+        "role": "Transport Contractor",
+        "practice": "Criminal Defense",
+        "rating": 5,
+        "quote": "I was anxious about a police notice. They explained my rights and the procedure calmly, and kept me updated before every date.",
+        "image": {
+          "src": "/images/testimonial-12.webp",
+          "alt": "Stock portrait representing Harpreet Singh"
+        }
+      },
+      {
+        "name": "Ananya Rao",
+        "role": "Marketing Consultant",
+        "practice": "Cyber & Technology Law",
+        "rating": 4,
+        "quote": "Our privacy policy and terms needed rewriting. The team translated complex requirements into documents our customers can actually read.",
+        "image": {
+          "src": "/images/testimonial-13.webp",
+          "alt": "Stock portrait representing Ananya Rao"
+        }
+      },
+      {
+        "name": "Karan Malhotra",
+        "role": "Real Estate Developer",
+        "practice": "Real Estate & Property Law",
+        "rating": 5,
+        "quote": "Their due diligence on a land parcel was detailed and well-organised. Risks were flagged early and explained in practical terms.",
+        "image": {
+          "src": "/images/testimonial-14.webp",
+          "alt": "Stock portrait representing Karan Malhotra"
+        }
+      },
+      {
+        "name": "Rohit Sharma",
+        "role": "Graduate Student",
+        "practice": "Immigration Law",
+        "rating": 5,
+        "quote": "As a first-time applicant, I had many questions. Every one was answered patiently, and the document checklist made the process manageable.",
+        "image": {
+          "src": "/images/testimonial-15.webp",
+          "alt": "Stock portrait representing Rohit Sharma"
+        }
+      }
+    ],
+    "form": {
+      "eyebrow": "Share Your Experience",
+      "title": "Leave a testimonial.",
+      "description": "Tell us about your experience working with our office. Please do not include confidential details about your matter.",
+      "labels": {
+        "name": "Full name",
+        "rating": "Your rating",
+        "comment": "Your comment"
+      },
+      "ratingOption": "star",
+      "ratingOptions": "stars",
+      "commentHint": "Between 20 and 600 characters.",
+      "consent": "I agree that this comment may be reviewed before any use.",
+      "submit": "Submit Testimonial",
+      "sending": "Preparing…",
+      "invalid": "Please add your name, choose a rating and write a comment of at least 20 characters.",
+      "opened": "Your email application has opened with this testimonial. It is sent only when you send that email.",
+      "notConfigured": "Testimonial submissions are not yet configured for this demonstration website."
     }
   }
 }

@@ -9,6 +9,7 @@ export function Header() {
       data={{
         links: brand.links,
         resources: brand.resources,
+        contactLinks: brand.contactMenu,
         consultation: brand.consultation,
         labels: ui.header,
         practiceLinks: practice.items.map(({ title, slug }) => ({
