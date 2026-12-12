@@ -1,4 +1,4 @@
-import { contact as content } from "@/data/template-app.json";
+import { contact as content } from "@/data/template";
 import { Container } from "@/components/common/Container";
 import { InnerPageBanner } from "@/components/common/InnerPageBanner";
 import { ContactSection } from "@/components/home/ContactSection";

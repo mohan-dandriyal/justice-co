@@ -1,4 +1,4 @@
-import { home, practiceAreas as practice } from "@/data/template-app.json";
+import { home, practiceAreas as practice } from "@/data/template";
 import { Container } from "@/components/common/Container";
 import { PrimaryButton } from "@/components/common/PrimaryButton";
 import { Reveal, RevealGroup, RevealItem } from "@/components/common/Reveal";

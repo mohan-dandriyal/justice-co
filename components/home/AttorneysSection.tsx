@@ -1,4 +1,4 @@
-import { attorneys, home, ui } from "@/data/template-app.json";
+import { attorneys, home, ui } from "@/data/template";
 import { Container } from "@/components/common/Container";
 import { PrimaryButton } from "@/components/common/PrimaryButton";
 import { Reveal } from "@/components/common/Reveal";

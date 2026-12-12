@@ -1,4 +1,4 @@
-import { contact } from "@/data/template-app.json";
+import { contact } from "@/data/template";
 import { Container } from "@/components/common/Container";
 import { Reveal } from "@/components/common/Reveal";
 import { SectionHeader } from "@/components/common/SectionHeader";

@@ -1,4 +1,4 @@
-import { common as brand, contact } from "@/data/template-app.json";
+import { common as brand, contact } from "@/data/template";
 import type { Metadata, Viewport } from "next";
 import "@fontsource-variable/inter";
 import "@fontsource-variable/playfair-display";

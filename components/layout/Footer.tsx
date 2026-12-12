@@ -1,4 +1,4 @@
-import { common as brand, practiceAreas as practice, contact, ui } from "@/data/template-app.json";
+import { common as brand, practiceAreas as practice, contact, ui } from "@/data/template";
 import Link from "next/link";
 import { Clock, Mail, MapPin, Phone } from "lucide-react";
 import { Brand } from "./Brand";
@@ -39,7 +39,7 @@ export function Footer() {
           <div>
             <h2>{ui.footer.quickLinks}</h2>
             <FooterLinks
-              links={[...brand.links, brand.why, ...brand.resources, brand.contactMenu[1]]}
+              links={[...brand.links, brand.why, ...brand.resources]}
             />
           </div>
           <div>
@@ -66,14 +66,17 @@ export function Footer() {
                 <Phone size={16} aria-hidden="true" />
                 {office.phone}
               </p>
+              {
+                office.hours && 
               <p>
                 <Clock size={16} aria-hidden="true" />
                 {office.hours}
               </p>
+              }
             </address>
           </div>
         </div>
-        <p className="site-draft">{brand.draft}</p>
+        {/* <p className="site-draft">{brand.draft}</p> */}
         <div className="footer-bottom">
           <p className="copyright">
             © {year} {brand.copyright} {brand.poweredBy.prefix}{" "}

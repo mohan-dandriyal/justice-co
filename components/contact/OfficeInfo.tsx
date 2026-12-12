@@ -1,4 +1,4 @@
-import { contact } from "@/data/template-app.json";
+import { contact } from "@/data/template";
 import { Clock, Mail, MapPin, Phone } from "lucide-react";
 import { Photo } from "@/components/common/Photo";
 
@@ -26,6 +26,7 @@ export function OfficeInfo() {
       <Photo image={contact.image} className="office-photo" sizes="(max-width: 900px) 92vw, 45vw" />
       <address>
         {rows.map(({ Icon, label, value, href }) => (
+          value &&
           <div className="office-row" key={label}>
             <span className="office-icon">
               <Icon size={18} strokeWidth={1.5} aria-hidden="true" />

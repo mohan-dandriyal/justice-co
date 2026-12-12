@@ -1,6 +1,6 @@
 import Image from "next/image";
 import Link from "next/link";
-import { common as brand } from "@/data/template-app.json";
+import { common as brand } from "@/data/template";
 
 /** Light logo for navy surfaces; dark logo for light surfaces. */
 export function Brand({

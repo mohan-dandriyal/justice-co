@@ -49,7 +49,6 @@
               "label": "FAQ",
               "url": "/faq"
             },
-            
             {
               "label": "Testimonials",
               "url": "/testimonials"
@@ -1967,10 +1966,10 @@
           "variants": {
             "LawContactContent1": {
               "office": {
-                "address": "Office address pending verification",
-                "email": "enquiries@justice-co.example",
-                "phone": "Phone number pending verification",
-                "hours": "Office hours pending verification",
+                "address": "123 Main St, New York, NY, USA",
+                "email": "info@gmail.com",
+                "phone": "+1 (000) 000 0000",
+                "hours": "",
                 "mapUrl": ""
               },
               "submit": "Submit enquiry",

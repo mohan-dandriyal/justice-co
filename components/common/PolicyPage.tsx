@@ -1,4 +1,4 @@
-import { ui } from "@/data/template-app.json";
+import { ui } from "@/data/template";
 import { Container } from "./Container";
 import { InnerPageBanner } from "./InnerPageBanner";
 import { TableOfContents, TextSections } from "./TextSections";

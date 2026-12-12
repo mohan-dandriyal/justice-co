@@ -1,4 +1,4 @@
-import { faq as content, ui } from "@/data/template-app.json";
+import { faq as content, ui } from "@/data/template";
 import { Container } from "@/components/common/Container";
 import { FAQDirectory } from "@/components/common/FAQDirectory";
 import { InnerPageBanner } from "@/components/common/InnerPageBanner";

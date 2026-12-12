@@ -1,4 +1,4 @@
-import { faq, home } from "@/data/template-app.json";
+import { faq, home } from "@/data/template";
 import { Container } from "@/components/common/Container";
 import { FAQAccordion } from "@/components/common/FAQAccordion";
 import { Photo } from "@/components/common/Photo";

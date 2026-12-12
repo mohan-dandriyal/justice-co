@@ -1,4 +1,4 @@
-import { home, ui } from "@/data/template-app.json";
+import { home, ui } from "@/data/template";
 import { AboutSection } from "@/components/home/AboutSection";
 import { AttorneysSection } from "@/components/home/AttorneysSection";
 import { CaseStudiesSection } from "@/components/home/CaseStudiesSection";

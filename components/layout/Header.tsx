@@ -1,4 +1,4 @@
-import { common as brand, practiceAreas as practice, ui } from "@/data/template-app.json";
+import { common as brand, practiceAreas as practice, ui } from "@/data/template";
 import { Brand } from "./Brand";
 import { HeaderNav } from "./HeaderNav";
 

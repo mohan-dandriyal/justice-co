@@ -1,4 +1,4 @@
-import { common as brand } from "@/data/template-app.json";
+import { common as brand } from "@/data/template";
 import type { Metadata } from "next";
 import type { PageContent } from "@/types/content";
 

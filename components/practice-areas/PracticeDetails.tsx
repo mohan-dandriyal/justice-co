@@ -4,7 +4,7 @@ import {
   common as brand,
   contact,
   ui,
-} from "@/data/template-app.json";
+} from "@/data/template";
 import Link from "next/link";
 import { Check, Mail, Phone } from "lucide-react";
 import { Container } from "@/components/common/Container";
